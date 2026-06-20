@@ -134,3 +134,8 @@
 .animate-tilt {
   animation: tilt 10s infinite linear;
 }
+
+/* Micro-interactions & animations */
+.animate-tilt {
+  animation: tilt 10s infinite linear;
+}
