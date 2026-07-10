@@ -2,7 +2,7 @@
 
 ![ViBee AI Code Thumbnail](public/vibe-code-editor-thumbnaail.svg)
 
-**ViBee AI Code** is a blazing-fast, AI-integrated web IDE built entirely in the browser using **Next.js App Router**, **Real-time WebContainers**, **Monaco Editor**, and **AI Copilot**. It offers real-time code execution, an AI-powered chat assistant, and support for multiple tech stacks — all wrapped in a stunning developer-first UI.
+**ViBee AI Code** is a blazing-fast, AI-integrated web IDE built entirely in the browser using **Next.js App Router**, **Real-time Real-time WebContainers**, **Monaco Editor**, and **AI Copilot**. It offers real-time code execution, an AI-powered chat assistant, and support for multiple tech stacks — all wrapped in a stunning developer-first UI.
 
 ---
 
@@ -15,7 +15,7 @@
 - 🗂️ **Custom File Explorer** – Create, rename, delete, and manage files/folders easily.
 - 🖊️ **Enhanced Monaco Editor** – Syntax highlighting, formatting, keybindings, and AI autocomplete.
 - 💡 **AI Suggestions with Ollama** – Local models give you code completion on `Ctrl + Space` or double `Enter`. Accept with `Tab`.
-- ⚙️ **Real-time WebContainers Integration** – Instantly run frontend/backend apps right in the browser.
+- ⚙️ **Real-time Real-time WebContainers Integration** – Instantly run frontend/backend apps right in the browser.
 - 💻 **Terminal with xterm.js** – Fully interactive embedded terminal experience.
 - 🤖 **AI Chat Assistant** – Share files with the AI and get help, refactors, or explanations.
 
@@ -31,7 +31,7 @@
 | Auth          | NextAuth (Google + GitHub OAuth)             |
 | Editor        | Monaco Editor                                |
 | AI Suggestion | Ollama (LLMs running locally via Docker)     |
-| Runtime       | Real-time WebContainers                                |
+| Runtime       | Real-time Real-time WebContainers                                |
 | Terminal      | xterm.js                                     |
 | Database      | MongoDB (via DATABASE_URL)                   |
 
@@ -115,7 +115,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 * [Monaco Editor](https://microsoft.github.io/monaco-editor/)
 * [Ollama](https://ollama.com/) – for offline LLMs
-* [Real-time WebContainers](https://webcontainers.io/)
+* [Real-time Real-time WebContainers](https://webcontainers.io/)
 * [xterm.js](https://xtermjs.org/)
 * [NextAuth.js](https://next-auth.js.org/)
 
